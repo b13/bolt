@@ -80,6 +80,6 @@ The extension is licensed under GPL v2+, same as the TYPO3 Core. See the LICENSE
 
 ## Sharing our expertise
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=bolt) that help
 us deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure
 long-term performance, reliability, and results in all our code.
